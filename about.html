@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D About - Prabin Koirala</title>
+<link rel="stylesheet" href="yama.html"
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glass Card */
+.card {
+    width: 900px;
+    height: 450px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    display: flex;
+    padding: 40px;
+    gap: 40px;
+    transform-style: preserve-3d;
+    transition: 0.5s;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+}
+
+/* 3D Hover Effect */
+.card:hover {
+    transform: rotateY(10deg) rotateX(5deg);
+}
+
+/* Image Section */
+.imgBox {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgBox img {
+    width: 250px;
+    border-radius: 50%;
+    border: 5px solid #00c6ff;
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Floating Animation */
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* Content */
+.content {
+    flex: 2;
+    color: white;
+}
+
+.content h1 {
+    font-size: 40px;
+    color: #00c6ff;
+    margin-bottom: 15px;
+}
+
+.content p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    padding: 8px 15px;
+    margin: 5px;
+    background: #00c6ff;
+    color: black;
+    border-radius: 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    transform: translateY(-5px) scale(1.1);
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #00c6ff;
+    color: black;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background: white;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .card {
+        flex-direction: column;
+        height: auto;
+        width: 90%;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="imgBox">
+        <img src="https://via.placeholder.com/250" alt="Prabin">
+    </div>
+
+    <div class="content">
+        <h1>Prabin Koirala</h1>
+
+        <p>
+            I am a creative web developer who loves building modern and interactive websites.
+            I focus on smooth animations, 3D design, and premium UI experiences.
+        </p>
+
+        <p>
+            My goal is to create visually stunning and high-performance websites that stand out.
+        </p>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>3D Design</span>
+            <span>UI/UX</span>
+        </div>
+
+        <a href="#" class="btn">Contact Me</a>
+    </div>
+
+</div>
+
+</body>
+</html>
